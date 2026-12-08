@@ -1,0 +1,6 @@
+{
+  "name": "Niloy Hasan — 3D Game Service & AnTuTu Lab",
+  "description": "Interactive 3D online game service, self-hosted GTA V port file vault, live phone hardware test mode, and smartphone AnTuTu benchmark checker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
